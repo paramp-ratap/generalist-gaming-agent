@@ -1,0 +1,15 @@
+# local environment and caches
+.venv/
+.nebula/
+__pycache__/
+*.pyc
+.DS_Store
+
+# competition data and third-party material (download from Kaggle instead)
+data/
+docs/
+reference/
+
+# local run output (videos, frames, logs)
+runs/
+kaggle_notebook/output_v*/
