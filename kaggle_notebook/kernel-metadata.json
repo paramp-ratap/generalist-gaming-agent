@@ -1,0 +1,17 @@
+{
+  "id": "parampratap/gga-off-line-planner",
+  "title": "GGA Off Line Planner",
+  "code_file": "gga-off-line-planner.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "generalist-gaming-agent"
+  ],
+  "model_sources": []
+}
